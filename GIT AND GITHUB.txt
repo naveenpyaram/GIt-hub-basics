@@ -1,0 +1,59 @@
+version control system
+1.local version control system.
+2.centralized version control system.
+3.distributed version control system.
+git,gitlabs,bigbucket,bitkeeper
+advantages of using git:
+1.simple to use
+2.fast.
+3.branching.
+4.fully distributed
+
+commands:
+how to verify git is installed or not -> git --version
+git config --global --list -> username,email.
+to set variables->
+git config --global user.name "",
+git config --global user.email "".
+git init -> initializes local repository  here by default master branch 
+git init -b main -> it creates on main branch
+git status -> repository on which branch and any commits added
+git add -> file will be added to working directory to local directory(.git) of staging area
+git rm --cached <file name> -> file will be removed from staging area
+git log -> commit history
+git commit -m "message"  -> it commits the files that you entered the files. and removed from staging  area.
+the file in the .git if it is changes in working directory it goes to modified state and it not in the staging area so to add we use git add <file name> then commit it. it will shows in git and another  commit history in the git.
+and the recent commit with unique id will be moved to head-main and oder will be under that commit.
+git commit -a -m "message" -> you can skip the staging and directly we can commit the file into git.
+GIT DIFF COMMAND.
+if we change the file data and use command git status it shows like file is modified but not shows exaclty what is changed so use GIT DIFF to know the exactly what is changed.
+and if our file is in staging area and we use GIT DIFF it not shows anything so 
+to show the staging area file we use GIT DIFF --STAGED.
+GIT ADD . -> if we have multiple files are untracked and want to add into staging area you can use it to add multiple files once.
+
+GIT RM --CACHED <FILE NAME> -> the file is removed from git and moved to working directory and it is untracked so we can directly remove from working directory.
+but if you directly delete that file from working directory it will be in git.
+Remote Repositories ----->
+1.github
+2.gitlabs.
+3.big bucket.
+GIT CLONE ->  to add the github repository to local machine.
+TAGGING 
+1.lightweight tags.
+2. annotated tags.
+git tag -> number of tags in the project.
+git tag -a v1.o -m "1st release" - > tag name(v1.0) given to the project.
+git show tag -> it shows the numbers of commits and commiter and detiails of project of that particular tag.
+if u add tags to the project it is in the local repo only not in the remote repository so 
+git push origin <version name> - it will push tags to the remote repo.
+git checkout or switch -> u can switch between branches
+git checkout -b  or -c feature1 ->it creates a new branch.
+git branch -> you can see number of branches of local repo
+git branch --all -> you can see the number of branches in local and repo too.
+git branch -d  feature 1 -> delete that branch.
+git push origin feature1 -> it pushes the branch to the github repo.
+BRANCHES HOW IT WORKS --->
+when we use single branch it is main it points to the recent commits with head and when we add new feature it also points to the same commit itself but when add commits to the new branch that branch head will points to the new commit within that branch and main branch still with that earlies commit.
+GIT MERGE:
+git merge feature1 -> it wil merge the files of feature1 branch to main.
+before merging basicaly we have to pull that brach and merge it.
